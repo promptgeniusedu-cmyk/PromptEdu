@@ -446,7 +446,7 @@ const appData = {
             yt: "https://www.youtube.com/@PromtEdu/videos",
             // HINWEIS: Prüfe genau, wie dein Mathe-Repo auf Github heißt. 
             // In deinem Code stand "MahteIntegral" (mit h vor t). Wenn das stimmt, lass es so.
-            web: "https://promptgeniusedu-cmyk.github.io/MahteIntegral/"
+            web: "https://promptgeniusedu-cmyk.github.io/Mathe/"
         }
     ],
 
