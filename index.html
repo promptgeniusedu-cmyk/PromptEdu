@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PromptEdu | Prompt Engineering für Schüler & Schule</title>
+    <meta name="description"
+        content="Die erste kostenlose Open-Source Plattform für Prompt Engineering in der Schule. Mathe, Deutsch & BWL mit KI meistern. Werde vom Konsumenten zum Architekten.">
+    <meta name="keywords"
+        content="Prompt Engineering, PromptEdu, Jonas Lück, KI in der Schule, ChatGPT Mathe Hilfe, Prompting Tutorial, Abitur Vorbereitung KI, Open Source Bildung">
+    <meta name="author" content="Jonas Lück">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="PromptEdu | Upgrade your Brain 🧠">
+    <meta property="og:description"
+        content="Lerne, wie du KI richtig nutzt. Keine Anmeldung. 100% Kostenlos. Starte jetzt die Evolution.">
+    <meta property="og:image" content="assets/logo.png">
+    <meta property="og:url" content="https://promptgeniusedu-cmyk.github.io/PromptEdu/">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "PromptEdu",
+      "url": "https://promptgeniusedu-cmyk.github.io/PromptEdu/",
+      "logo": "assets/logo.png",
+      "founder": {
+        "@type": "Person",
+        "name": "Jonas Lück"
+      },
+      "description": "Open Source Plattform für KI-Bildung und Prompt Engineering an Schulen.",
+      "sameAs": [
+        "https://www.youtube.com/@DeinKanalName" 
+      ]
+    }
+    </script>
+</head>
+
+<body class="dark-mode">
+    <canvas id="particles-canvas"></canvas>
+
+    <header>
+        <div class="container navbar">
+            <div class="logo" title="Klicken zum Pausieren/Abspielen">
+                <video id="brand-video" autoplay loop muted playsinline
+                    onclick="this.paused ? this.play() : this.pause()"
+                    style="height: 90px; width: auto; vertical-align: middle;">
+                    <source src="assets/logo.mp4" type="video/mp4">
+                    Prompt<span class="gradient-animate">Edu</span>
+                </video>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="#start" class="nav-link">Start</a></li>
+                <li><a href="#features" class="nav-link">Funktion</a></li>
+                <li><a href="#prompts" class="nav-link">Prompts</a></li>
+                <li><a href="#labor" class="nav-link" style="color:var(--neon-purple)">Labor</a></li>
+                <li><a href="#sims" class="nav-link">Sims</a></li>
+                <li onclick="document.body.classList.toggle('light-mode')" style="cursor:pointer">💡</li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+            </div>
+        </div>
+    </header>
+
+    <section id="start" class="hero">
+        <div class="container">
+            <h1 id="hero-h1">Loading System...</h1>
+            <p id="hero-p">Initialisiere kognitive Architektur...</p>
+            <div style="margin-top:3rem">
+                <a href="#prompts" class="btn btn-primary"
+                    style="display:inline-block; width:auto; padding:1.2rem 3rem; font-size:1.1rem;">Jetzt Starten</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="section-padding">
+        <div class="container">
+            <div class="text-center" style="margin-bottom:4rem">
+                <h2>Kern<span style="color:var(--neon-blue)">funktionen</span></h2>
+            </div>
+            <div id="features-grid" class="grid"></div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="background:rgba(255,255,255,0.01)">
+        <div class="container">
+            <div class="text-center" style="margin-bottom:4rem">
+                <h2>Erfolg in <span style="color:var(--neon-green)">Zahlen</span></h2>
+            </div>
+            <div id="stats-grid" class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+            </div>
+        </div>
+    </section>
+
+    <section id="tutorial" class="section-padding"
+        style="background: linear-gradient(180deg, rgba(15,23,42,0) 0%, rgba(59, 130, 246, 0.05) 100%);">
+        <div class="container text-center">
+            <h2 style="margin-bottom:1rem">Was ist <span class="gradient-animate">Prompting?</span></h2>
+            <p style="color:var(--text-muted); max-width:600px; margin:0 auto 3rem auto;">Die 1-Minute-Einführung:
+                Verstehe das System, bevor du startest.</p>
+
+            <div class="wizard-card">
+                <div class="wizard-content">
+
+                    <div class="wizard-step active" data-step="1">
+                        <h4><span class="step-badge">1</span> Was ist KI?</h4>
+                        <p>Stell dir KI wie einen extrem schnellen, aber sehr gehorsamen Assistenten vor. Er weiß
+                            unglaublich viel, tut aber <strong>nur</strong> genau das, was du ihm sagst.</p>
+                    </div>
+
+                    <div class="wizard-step" data-step="2">
+                        <h4><span class="step-badge">2</span> Was ist ein "Prompt"?</h4>
+                        <p>Ein "Prompt" ist deine <strong>Anweisung</strong> an die KI.<br><br>
+                            <span style="color:var(--neon-red)">❌ Schlecht:</span> "Hilf mir bei Mathe."<br>
+                            <span style="color:var(--neon-green)">✅ Gut:</span> "Erkläre mir den Satz des Pythagoras
+                            Schritt für Schritt."
+                        </p>
+                    </div>
+
+                    <div class="wizard-step" data-step="3">
+                        <h4><span class="step-badge">3</span> Das Problem</h4>
+                        <p>Unklare Anweisung ("Müll rein") = Schlechte Antwort ("Müll raus"). Die meisten Schüler nutzen
+                            KI falsch.</p>
+                    </div>
+
+                    <div class="wizard-step" data-step="4">
+                        <h4><span class="step-badge">4</span> Was ist "Prompt Engineering"?</h4>
+                        <p>Die Kunst, <strong>gute Anweisungen</strong> zu schreiben. Du musst der KI eine Rolle geben:
+                            "Du bist ein geduldiger Mathe-Lehrer".</p>
+                    </div>
+
+                    <div class="wizard-step" data-step="5">
+                        <h4><span class="step-badge">5</span> Das Fehler-Denken</h4>
+                        <p>Viele nutzen KI zum Abschreiben. Das ist "kognitives Offloading" – du lagerst das Denken aus.
+                            Ergebnis: Du lernst nichts.</p>
+                    </div>
+
+                    <div class="wizard-step" data-step="6">
+                        <h4><span class="step-badge">6</span> Die Lösung</h4>
+                        <p>Nutze die KI als <strong>Trainer</strong>. Zwinge sie, dir das System hinter der Aufgabe zu
+                            erklären.</p>
+                    </div>
+
+                    <div class="wizard-step" data-step="7">
+                        <h4><span class="step-badge">7</span> PromptEdu nutzen</h4>
+                        <p>Wir haben <strong>Profi-Prompts</strong> für dich gebaut. Sie sind so programmiert, dass die
+                            KI dir beim Verstehen hilft.</p>
+                    </div>
+
+                    <div class="wizard-step" data-step="8">
+                        <h4><span class="step-badge">8</span> Bedienung (1/2)</h4>
+                        <p>Scrolle nach unten zur <strong>Prompt-Bibliothek</strong>. Suche dein Fach (z.B. "Mathe").
+                        </p>
+                    </div>
+
+                    <div class="wizard-step" data-step="9">
+                        <h4><span class="step-badge">9</span> Bedienung (2/2)</h4>
+                        <p>Klicke auf <strong>"Prompt kopieren"</strong>. Gehe zu ChatGPT, füge den Text ein.</p>
+                    </div>
+
+                    <div class="wizard-step" data-step="10">
+                        <h4><span class="step-badge">10</span> Starten</h4>
+                        <p>Füge <strong>hinter</strong> dem Prompt deine Aufgabe ein. Drücke Enter.<br><br><strong
+                                style="color:var(--neon-blue)">Bereit? Los geht's.</strong></p>
+                    </div>
+                </div>
+
+                <div class="wizard-navigation">
+                    <button class="btn btn-outline" id="prev-step" disabled>Zurück</button>
+                    <div class="progress-indicator">
+                        <span id="step-counter">Schritt 1 / 10</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" id="next-step">Weiter</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="background: #0f172a; position: relative; overflow: hidden;">
+        <div
+            style="position: absolute; top:0; left:0; width:100%; height:2px; background: linear-gradient(90deg, transparent, var(--neon-cyan), transparent);">
+        </div>
+
+        <div class="container">
+            <div class="text-center" style="margin-bottom: 3rem;">
+                <h2 style="font-size: 2.5rem;">System <span style="color:var(--neon-cyan)">Architektur</span></h2>
+                <p style="color:var(--text-muted);">Das operative Protokoll. So nutzt du PromptEdu für maximale
+                    Effizienz.</p>
+            </div>
+
+            <div class="ops-grid">
+                <div class="ops-card">
+                    <div class="ops-number">01</div>
+                    <div class="ops-icon">📂</div>
+                    <h3>Wähle das Modul</h3>
+                    <p>Gehe in die <strong>Prompt-Bibliothek</strong> unten. Suche dein Fach. Kopiere den Prompt.</p>
+                    <div class="ops-status" style="border-color: var(--neon-blue); color: var(--neon-blue);">Status:
+                        Input</div>
+                </div>
+
+                <div class="ops-arrow">➔</div>
+
+                <div class="ops-card">
+                    <div class="ops-number">02</div>
+                    <div class="ops-icon">💉</div>
+                    <h3>Iniziere die KI</h3>
+                    <p>Öffne ChatGPT. Füge den Prompt ein. <strong>WICHTIG:</strong> Füge danach deine Aufgabe hinzu.
+                    </p>
+                    <div class="ops-status" style="border-color: var(--neon-green); color: var(--neon-green);">Status:
+                        Processing</div>
+                </div>
+
+                <div class="ops-arrow">➔</div>
+
+                <div class="ops-card">
+                    <div class="ops-number">03</div>
+                    <div class="ops-icon">🧪</div>
+                    <h3>Aktiviere das Labor</h3>
+                    <p>Nutze das <strong>Labor</strong>, um Webseiten oder Simulationen zu generieren.</p>
+                    <div class="ops-status" style="border-color: var(--neon-purple); color: var(--neon-purple);">Status:
+                        Creation</div>
+                </div>
+            </div>
+
+            <div class="efficiency-box">
+                <span style="font-size:1.2rem; font-weight:bold;">⚡ System-Effizienz:</span>
+                Durch dieses Protokoll vermeidest du Halluzinationen und erhöhst die Lerntiefe um <span
+                    style="color:var(--neon-green)">300%</span>.
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding story-text">
+        <div class="container">
+            <div class="text-center" style="margin-bottom:4rem">
+                <h2 id="story-h2">Story</h2>
+                <div id="story-p" style="margin-top:2rem;"></div>
+            </div>
+            <div class="video-wrapper">
+                <iframe id="video-frame" src="" frameborder="0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding story-text" style="background:rgba(255,255,255,0.01)">
+        <div class="container text-center">
+            <h2 id="about-h2">Über mich</h2>
+            <p id="about-p" style="margin-top:2rem"></p>
+        </div>
+    </section>
+
+    <section id="prompts" class="section-padding">
+        <div class="container">
+            <div class="text-center" style="margin-bottom:4rem">
+                <h2>Prompt <span class="gradient-animate">Bibliothek</span></h2>
+            </div>
+            <div class="search-wrapper">
+                <input type="text" id="search-input" class="search-input"
+                    placeholder="🔍 Suche nach Mathe, Analyse, BWL...">
+            </div>
+            <div id="prompt-grid" class="grid"></div>
+        </div>
+    </section>
+
+    <section id="labor" class="section-padding" style="background:rgba(139, 92, 246, 0.05)">
+        <div class="container">
+            <div class="text-center" style="margin-bottom:2rem">
+                <h2>Das <span style="color:var(--neon-purple)">Labor</span></h2>
+                <p style="color:var(--text-muted); max-width:600px; margin:1rem auto;">Prompt Chaining: Verbinde deine
+                    Analyse-Ergebnisse mit diesen Generatoren.</p>
+            </div>
+            <div id="generator-grid" class="grid"></div>
+        </div>
+    </section>
+
+    <section id="sims" class="section-padding" style="background:rgba(6, 182, 212, 0.03)">
+        <div class="container">
+            <div class="text-center" style="margin-bottom:4rem">
+                <h2>Interaktive <span style="color:var(--neon-cyan)">Simulationen</span></h2>
+            </div>
+            <div id="sim-grid" class="grid"></div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center" style="margin-bottom:4rem">
+                <h2>Top 10 <span style="color:var(--neon-gold)">Prompts</span></h2>
+            </div>
+            <div id="top10-grid" class="grid"></div>
+        </div>
+    </section>
+
+    <section id="faq" class="section-padding" style="background:rgba(255,255,255,0.01)">
+        <div class="container" style="max-width:800px">
+            <div class="text-center" style="margin-bottom:4rem">
+                <h2>Häufige <span style="color:var(--neon-purple)">Fragen</span></h2>
+            </div>
+            <div id="faq-container"></div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container text-center">
+            <h2 style="margin-bottom:3rem">Deine <span style="color:var(--neon-blue)">Meinung</span> zählt</h2>
+            <div class="survey-container">
+                <iframe id="survey-frame" src="" width="100%" height="600" frameborder="0" marginheight="0"
+                    marginwidth="0">Lade Umfrage...</iframe>
+            </div>
+        </div>
+    </section>
+
+    <footer
+        style="background: #000; border-top: 1px solid rgba(0, 255, 255, 0.1); padding: 3rem 0; position: relative; z-index: 10;">
+        <div class="container">
+            <div class="footer-content"
+                style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+
+                <div class="footer-logo" style="display: flex; align-items: center; gap: 10px;">
+                    <img src="assets/logo.png" alt="PromptEdu" style="height: 40px; width: auto;">
+                    <span style="font-weight: 900; color: #fff; letter-spacing: 1px;">PROMPT<span
+                            style="color:var(--neon-blue)">EDU</span></span>
+                </div>
+
+                <div class="footer-center" style="text-align: center;">
+                    <p style="color:var(--text-muted); font-size:0.9rem; margin:0;">Architecture by Jonas Lück © 2026
+                    </p>
+                </div>
+
+                <div class="footer-legal" style="display: flex; gap: 15px;">
+                    <button onclick="openImpressumModal()" class="btn-link"
+                        style="color: var(--text-muted); cursor: pointer; background: none; border: none; font-size: 0.9rem;">Impressum</button>
+                    <button onclick="openPrivacyModal()" class="btn-link"
+                        style="color: var(--text-muted); cursor: pointer; background: none; border: none; font-size: 0.9rem;">Datenschutz</button>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <div id="scroll-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" style="z-index: 2147483647;">
+        ▲
+    </div>
+
+    <div id="cookie-banner" style="z-index: 10000;">
+        <div class="cookie-content">
+            <div style="display:flex; align-items:center; gap:15px;">
+                <img src="assets/logo.png" alt="Logo" style="height:30px;">
+                <p style="margin:0; font-size:0.9rem; color:#ccc;"><strong>System-Start:</strong> Wir nutzen externe
+                    Schnittstellen (YouTube/Google). Lokaler Speicher wird für deinen Fortschritt genutzt.</p>
+            </div>
+            <button class="btn-small" onclick="acceptCookies()"
+                style="background:var(--neon-green); color:#000; border:none; padding:8px 16px; border-radius:4px; font-weight:bold; cursor:pointer;">Akzeptieren</button>
+        </div>
+    </div>
+
+    <div id="impressum-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeImpressumModal()">&times;</span>
+            <h2 style="border-bottom: 2px solid var(--neon-blue); padding-bottom: 10px; margin-bottom: 20px;">Impressum
+            </h2>
+            <div id="impressum-text-body" style="line-height: 1.8; color: var(--text-muted);">
+            </div>
+        </div>
+    </div>
+
+    <div id="privacy-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closePrivacyModal()">&times;</span>
+            <h2 style="border-bottom: 2px solid var(--neon-green); padding-bottom: 10px; margin-bottom: 20px;">
+                Datenschutz</h2>
+            <div class="legal-text">
+                <h3>1. Verantwortlicher</h3>
+                <p>Jonas Lück, Feldkirchenring 20, 22926 Ahrensburg.<br>E-Mail: prompteduj@gmail.com</p>
+                <h3>2. Hosting</h3>
+                <p>GitHub Pages (Server Logs: IP, Browser, Zeit).</p>
+                <h3>3. Module</h3>
+                <p>YouTube (No-Cookie Modus), Google Forms.</p>
+                <h3>4. Speicher</h3>
+                <p>Local Storage für User-Settings (Darkmode, Tutorials).</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
